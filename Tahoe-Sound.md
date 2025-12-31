@@ -61,7 +61,7 @@ reset
 
 ![](assets/tahoe-sound-006.png)
 
-## Step3 - Root Patching
+## Step 3 - Root Patching
 
 Next steps are to setup and run the root patching. Using the System Information and System Settings apps we can see there is no audio device available to the VM.
 
