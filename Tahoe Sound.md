@@ -1,4 +1,4 @@
-# Tahoe Sound Support
+# Tahoe Sound Support *(DRAFT)*
 
 ## Background
 macOS 26 Tahoe removed support for HDA Audio as the only supported Intel Macs are now T2 based which provides the sound capabilities to the machine. The AppleHDA.kext, which is used for non-T2 audio, was removed in beta 2 of Tahoe. To add VMware HDA sound back to Tahoe, the system will need to be patched after installation with root patches to restore the beta AppleHDA.kext. This KEXT cannot be loaded via OpenCore as it must be placed in the /System/Library/Extensions folder to function correctly.
