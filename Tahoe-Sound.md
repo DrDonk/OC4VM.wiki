@@ -22,7 +22,7 @@ Boot the VM and at the selector screen p[ress the *SPACE* key to stop the automa
 
 ![](assets/tahoe-sound-001.png)
 
- Using the *RIGHT ARROW* key seelct the "OpenShell" icon and press *ENTER*.
+ Using the *RIGHT ARROW* key select the "OpenShell" icon and press *ENTER*.
  
 ![](assets/tahoe-sound-002.png)
 
