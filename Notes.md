@@ -8,7 +8,7 @@ These are my random notes whilst I was working on OC4VM. They may prove useful f
 
 Cores for AMD CPUs can now be set in VMware using the UI in the same way as for Intel CPUs.
 
-#### 1.1.1 Current Method
+### 1.1.1 Current Method
 The setting of the number of cores for an AMD processor needs to carefully managed as AMD CPUs
 use different methods compared to an Intel CPU. To allow VMware to boot macOS on an AMD CPU OC4VM
 uses OpenCore capabilities to emulate an Intel CPU when using an AMD CPU.
