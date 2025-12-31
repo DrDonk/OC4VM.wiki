@@ -63,24 +63,38 @@ reset
 
 ## Step3 - Root Patching
 
+Next steps are to setup and run the root patching. Using the System Information and System Settings apps we can see there is no audio device available to the VM.
+
 ![](assets/tahoe-sound-009.png)
 
-![](assets/tahoe-sound-010.png)
+Next, and most important, step is to install the KDK that matches the installed version of Tahoe. In the screenshots it is Tahoe 26.2 (25C56). Double click the downloaded KDK DMG file and then run the installer from the mounted DMG. The installation takes a few minutes as it writes quite a large number of files to the system drive.
 
 ![](assets/tahoe-sound-011.png)
-
+ 
 ![](assets/tahoe-sound-012.png)
 
 ![](assets/tahoe-sound-013.png)
 
+Time to start the actual patching process. Open the MyKextInstaller app and check the status screen.
+
+"Kernel Debug Kit", "System Integrity Protection" and "System Information" sections should all have a green inidcator. Ignore the "AppleALC" section we do not need that for VMware and installing it will break sound output.
+
 ![](assets/tahoe-sound-014.png)
+
+Click "Install Kexts" in the sidebar and authorise the privileged helper tool.
 
 ![](assets/tahoe-sound-015.png)
 
+Select the downloaded and decompressed AppleHDA.kext and press the "Selects Kexts" button.
+
 ![](assets/tahoe-sound-016.png)
 
-![](assets/tahoe-sound-017.png)
+The patching process does take a few minutes so wait until you see the reboot message. Reboot the system to load the audio driver.
 
 ![](assets/tahoe-sound-018.png)
 
+Checking with the System Information and System Settings apps we can see there is now an audio device available to the VM.
+
 ![](assets/tahoe-sound-019.png)
+
+If you want to recover disk space, re-run the MyKextInstaller app and select "Uninstall KDKs" from the sidebar.
