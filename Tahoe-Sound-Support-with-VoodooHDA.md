@@ -1,7 +1,7 @@
 # Tahoe Sound Support with VoodooHDA
 
-[!TIP]
-This method is much simpler than using the AppleHDA root patching method.
+> [!TIP]
+> This method is much simpler than using the AppleHDA root patching method.
 
 ## Background
 macOS 26 Tahoe removed support for HDA Audio as the only supported Intel Macs are now T2 based which provides the sound capabilities to the machine. The AppleHDA.kext, which is used for non-T2 audio, was removed in beta 2 of Tahoe. To add VMware HDA sound back to Tahoe, the system will need to be modified after installation to install the VoodooHDA.kext. This KEXT cannot be loaded via OpenCore as it is dependent on other KEXTs to function correctly.
