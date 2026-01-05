@@ -25,7 +25,7 @@ Usage: shrinkdisk
 ### 1.2 cpuid
 
 This program dumps the guests CPUID data which is used for debugging certain issues
-within the guest. The cpuid utiltiy has many parameters but the recommended options
+within the guest. The cpuid utility has many parameters but the recommended options
 are these:
 
 ```
