@@ -25,10 +25,10 @@ T2 enabled Macs:
 There is a command line tool available which will generate the lines for the VMX file in tools/host:
 
 * regen.sh - Linux and macOS
-* regen.ps1 - Windows PowerShell
+* regen.cmd - Windows
 
 ```
-Usage: regen.sh/regen.ps1 path_to_vmx_file
+Usage: regen.sh/regen.cmd path_to_vmx_file
 ```
 The tool will show you the settings being set and write them to the specified VMX file.
 
