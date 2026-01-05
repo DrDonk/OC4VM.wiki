@@ -1,1 +1,1 @@
-(c) David Parsons 2023-2026
+© David Parsons 2023-2026
