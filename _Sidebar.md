@@ -1,7 +1,6 @@
 
-<details>
-<summary>ABC</summary>
+# [[Home]]
 
-[Building OC4VM](https://github.com/DrDonk/OC4VM/wiki/Building-OC4VM)
+## OC4VM
+[[Building-OC4VM)]]
 
-</details>
