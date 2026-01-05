@@ -11,7 +11,6 @@ Macports for these dependencies but this has not been tested.
 Once brew is installed run the following commands to install the required software:
 ```
 brew install p7zip
-brew install pandoc
 ```
 
 Now clone the OC4VM repository using:
