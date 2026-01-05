@@ -4,9 +4,17 @@
 
 Tested macOS versions
 
-Big Sur
-Monterey
-Ventura
-Sonoma
-Sequoia
-Tahoe
+:white_square_button: Catalina
+
+:white_check_mark: Big Sur
+
+:white_check_mark: Monterey
+
+:white_check_mark: Ventura
+
+:white_check_mark: Sonoma
+
+:white_check_mark: Sequoia
+
+:warning: Tahoe
+
