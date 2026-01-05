@@ -1,10 +1,10 @@
 [Home](https://github.com/DrDonk/OC4VM/wiki/Home)
 <details>
 <summary>OC4VM</summary>
-* [Building OC4VM](https://github.com/DrDonk/OC4VM/wiki/Building-OC4VM)
-* [FAQ](https://github.com/DrDonk/OC4VM/wiki/FAQ)
-* [Notes](https://github.com/DrDonk/OC4VM/wiki/Notes)
-* [Tools](https://github.com/DrDonk/OC4VM/wiki/OC4VM-Tools)
+[Building OC4VM](https://github.com/DrDonk/OC4VM/wiki/Building-OC4VM)
+[FAQ](https://github.com/DrDonk/OC4VM/wiki/FAQ)
+[Notes](https://github.com/DrDonk/OC4VM/wiki/Notes)
+[Tools](https://github.com/DrDonk/OC4VM/wiki/OC4VM-Tools)
 </details>
 
 <details>
