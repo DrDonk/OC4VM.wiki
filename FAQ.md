@@ -1,1 +1,2 @@
-# OC4VM Frequently Asked Questions
+# Frequently Asked Questions
+## CPUs & Cores 
