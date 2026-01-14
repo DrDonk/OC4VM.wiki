@@ -11,5 +11,6 @@
 
 ## macOS
 - ### [[Spoofing A Real Mac]]
+- ### [[Tahoe-Limitations]]
 - ### [[Tahoe Sound Support with AppleHDA]]
 - ### [[Tahoe Sound Support with VoodooHDA]]
