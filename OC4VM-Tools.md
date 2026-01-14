@@ -1,6 +1,6 @@
 # OC4VM Tools
 
-## 1.0 OC4VM - Guest Tools
+## OC4VM - Guest Tools
 The OpenCore boot disk contains some useful tools to  provide information about the macOS guest.
 These tools are rarely needed but can be useful for diagnosing guest issues.
 
@@ -13,16 +13,16 @@ and the tools are found at:
 ```
 /Volumes/OPENCORE/OC4VM/tools/guest
 ```
-
-### 1.1 shrinkdisk
+***
+### shrinkdisk
 The shrinkdisk tool is used to recover unused disk space from the virtual drive. This
 can potentially reduce the amount of space used on the host system.
 
 ```
 Usage: shrinkdisk
 ```
-
-### 1.2 cpuid
+***
+### cpuid
 
 This program dumps the guests CPUID data which is used for debugging certain issues
 within the guest. The cpuid utility has many parameters but the recommended options
@@ -31,8 +31,8 @@ are these:
 ```
 Usage: cpuid -d -c0
 ```
-
-### 1.3 sysinfo
+***
+### sysinfo
 
 Use this tool if you have spoofed a real Mac and want to check the details in the guest.
 It will show the settings and NVRAM variables that are set when imitation a real Mac such
@@ -42,15 +42,15 @@ as serial number, ROM, MLB etc..
 Usage: sysinfo
 ```
 
-## 2.0 OC4VM - Host Tools
+## OC4VM - Host Tools
 There are also tools located in the distribution package which are for use on the host
 machine to modify the VMware VMX file. The host tools are located in the folder:
 ```
 <installation_path>/tools/<linux/macos/windows>
 ```
 where there is a folder for each host operating system.
-
-## 2.1 macguest
+***
+## macguest
 VMware Workstation does not allow the selection of the macOS Guest types in the user interface.
 This small program allows a VMX file to be opened and the version of macOS selected and written
 back to the file.
@@ -78,8 +78,8 @@ Options:
 Example:
   macguest.sh -f ~/VMs/macos.vmx
 ```
-
-## 2.2 regen
+***
+## regen
 This tool allows the guest to mimic an iMac 2019 (iMac19,2). There are 2 versions command line tool available 
 in tools/<host_os_name>:
 
