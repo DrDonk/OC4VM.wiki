@@ -7,6 +7,8 @@
 - ### [[FAQ]]
 - ### [[Notes]]
 
+## VMware
+
 ## macOS
 - ### [[Spoofing A Real Mac]]
 - ### [[Tahoe Sound Support with AppleHDA]]
