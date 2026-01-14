@@ -1,6 +1,6 @@
 # Spoofing Virtual Apple Mac Model
 
-> [!WARNING]
+> [!Caution]
 > It is recommended that you do not do this unless absolutely neccessary. VMs can be unstable and have kernel panics when setup to mimic an actual Apple Mac. iCloud and Apple AppStore can be problematic in macOS VMs even with spoofing.
 
 If you want to make the VM look like a specific Mac model settings can be configured in the
