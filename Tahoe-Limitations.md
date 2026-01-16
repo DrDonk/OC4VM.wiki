@@ -1,4 +1,4 @@
-> [!WARNING]
+> [!CAUTION]
 > Tahoe is not recommended as a virtual machine at this time. 
 > <br/>Use Sonoma or Sequoia if you want a supported macOS VM.
 ***
