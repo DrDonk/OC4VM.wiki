@@ -8,6 +8,7 @@
 - ### [[Notes]]
 
 ## VMware
+- ### [[CPUs and Cores]]
 - ### [[Make Boot Drive Writeable]]
 
 ## macOS
