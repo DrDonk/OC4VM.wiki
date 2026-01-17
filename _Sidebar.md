@@ -8,6 +8,7 @@
 - ### [[Notes]]
 
 ## VMware
+- ### [[Make Boot Drive Writeable]]
 
 ## macOS
 - ### [[Spoofing A Real Mac]]
