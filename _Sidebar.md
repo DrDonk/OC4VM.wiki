@@ -1,11 +1,12 @@
 
 # [[Home]]
 
+## General
+
 ## OC4VM
 - ### [[Building OC4VM]]
 - ### [[OC4VM Tools]]
 - ### [[FAQ]]
-- ### [[Notes]]
 
 ## VMware
 - ### [[CPUs and Cores]]
@@ -16,3 +17,6 @@
 - ### [[Tahoe Limitations]]
 - ### [[Tahoe Sound Support with AppleHDA]]
 - ### [[Tahoe Sound Support with VoodooHDA]]
+
+## Technical
+- ### [[Notes]]
