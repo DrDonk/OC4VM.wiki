@@ -98,4 +98,4 @@
 
 ![](assets/macOS-AMD-2026-01-17-14-26-29.png)
 
-### Now power down your VM for [post-installation](After Installation) tasks.
+### Now power down your VM for [post-installation](After-Installation) tasks.
