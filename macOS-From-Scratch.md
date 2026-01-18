@@ -7,3 +7,5 @@ The process is shown in these wiki pages:
 1. [[Before Installation]]
 2. [[Installing macOS]]
 3. [[After Installation]]
+
+The demo was built using Ubuntu 25.04 on an AMD Ryzen PC, but the steps are the same on other OSes and platforms.
