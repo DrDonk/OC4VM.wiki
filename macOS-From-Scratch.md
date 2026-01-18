@@ -8,4 +8,4 @@ The process is shown in these wiki pages:
 2. [[Installing macOS]]
 3. [[After Installation]]
 
-The demo was built using Ubuntu 25.04 on an AMD Ryzen PC, but the steps are the same on other OSes and platforms.
+The demo was built using VMware Workstation Pro 25H2 with Ubuntu 25.04 on an AMD Ryzen PC, but the steps are the same on other OSes and platforms.
