@@ -1,12 +1,32 @@
-# WIP
+# Pre-installation Steps
 
-1. Get recoveryOS utility
+## Get the recoveryOS utility
 
+The recoveryOS utility must be downloaded from my project on [GitHub](https://github.com/DrDonk/recoveryOS/releases/tag/1.0.0). Please follow the [instructions](https://github.com/DrDonk/recoveryOS/blob/main/README.md) to set that up on your operating system.
 
-2. Run recoveryOS and create a VMDK
+> [!NOTE]  
+> Do make sure the qemu-img utility is installed on your system so the correct disk format can be 
+> created from the raw download.
+
+## Run recoveryOS and create a recovery VMDK
+Navigate to the extracted recoveryOS folder and then switch to one of these subfolders to find the correct build for your host operating system (I assume that this is for Intel/AMD machines.)
+
+* Linux   - recoveryOS/linux/amd64
+* macOS   - recoveryOS/macos/amd64
+* Windows - recoveryOS/windows/amd64
+
+Open a terminal or shell and then run the recoveryOS program in that folder.
+
 ```
-dave@beryllium:~/vmware/build/recoveryOS/linux/amd64$ ./recoveryOS 
+ ./recoveryOS 
+```
 
+From the menu select 6 for Sequoia and press enter to start the download.
+When the download has complete another menu is displayed to select output formats, and you should select 1 for VMDK and press enter.
+
+This is the output you should see when running the program.
+
+```
 OC4VM recoveryOS Image Maker
 ============================
 Version 1.0.0-e04f399
@@ -51,33 +71,56 @@ Created vmdk disk: sequoia.vmdk
 
 Done! Your recoveryOS image is ready.
 ```
+List the folder contents and you should see these 3 files.
 
-Gives us these
+`sequoia.chunklist  sequoia.dmg  sequoia.vmdk`
 
-sequoia.chunklist  sequoia.dmg  sequoia.vmdk
+You can delete the chunklist and dmg files if needed.
 
-3. Copy the template 
+## Copy the VMware template 
+Open the OC4VM folder and navigate to the `vmware` folder. Copy either the `AMD` or `Intel` folder to a new location. The new folder can be renamed if required.
 ![](assets/Screenshot-From-2026-01-17-12-51-50.png)
 
-4. Open VM
+## Open VM
+Now we are going to setup the new VM to use the downloaded recovery image.
 ![](assets/Screenshot-From-2026-01-17-13-02-36.png)
 
-5. Change CPU count
+## Change CPU count
+I recommend changing the core count from the defaults in the template. Whilst the defaults work it would be better to increase them to privide more processing power.
+
+Always use multiples of 2 if possible as there are issues with odd core counts. So in this example we see the defailts as 1 CPU & 2 cores.
 ![](assets/Screenshot-From-2026-01-17-13-02-52.png)
+
+This has been doubled be increasing the core count.
 ![](assets/Screenshot-From-2026-01-17-13-02-59.png)
 
-6. Add ROS VMDK
+> [!IMPORTANT]  
+> During installation keep cores and memory values close to the defaults. It is better 
+> to get macOS installed take a snapshot and then experiment with larger values.
+> You can always rollback the snapshot if something goes wrong.
+
+## Add RecoveryOS VMDK to the VM
+
+Next we will add the sequioa.vmdk created earlier to the VM. 
+
+Click on the "Add" button in the "Virtual Machine Settings" dialog and select "Hard Disk"
 ![](assets/Screenshot-From-2026-01-17-13-07-05.png)
+
+Use "SATA" as the disk type.
 ![](assets/Screenshot-From-2026-01-17-13-07-10.png)
+
+And select "Use an existing virtual disk".
+
 ![](assets/Screenshot-From-2026-01-17-13-07-17.png)
+
+Browse and select the sequoia.vmdk file and press "Finish"
+
 ![](assets/Screenshot-From-2026-01-17-13-07-33.png)
+
+You may be prompted to convert the file and you can select either option but do not press "Cancel".
 ![](assets/Screenshot-From-2026-01-17-13-07-39.png)
+
+You should now see the sequoia.vmdk file added to guest settings.
 ![](assets/Screenshot-From-2026-01-17-13-07-49.png)
 
-7. Save VM
-
-
-
-
-
-
+Finally save the VM and got to [Istalling macOS](Istalling macOS).
