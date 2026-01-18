@@ -4,6 +4,9 @@
 ## General
 
 ## [[macoS From Scratch]]
+- ### [Before Installation]]
+- ### [Installing]]
+- ### [After Installation]]
 
 ## OC4VM
 - ### [[Building OC4VM]]
