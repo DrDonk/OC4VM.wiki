@@ -90,6 +90,7 @@
 > [!CAUTION]  
 > Always select "Only Download Automatically" or you may find the VM has been 
 > automatically upgraded to a different version.
+
 ![](assets/macOS-AMD-2026-01-17-14-25-57.png)
 
 ### "Welcome to Mac"!
@@ -97,4 +98,4 @@
 
 ![](assets/macOS-AMD-2026-01-17-14-26-29.png)
 
-### Now power down your VM for post-installation tasks.
+### Now power down your VM for [post-installation](After Installation) tasks.
