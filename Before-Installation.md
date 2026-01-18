@@ -123,4 +123,4 @@ You may be prompted to convert the file and you can select either option but do 
 You should now see the sequoia.vmdk file added to guest settings.
 ![](assets/Screenshot-From-2026-01-17-13-07-49.png)
 
-Finally save the VM and got to [Installing macOS](Installing macOS).
+Finally save the VM and got to [Installing macOS](Installing-macOS).
