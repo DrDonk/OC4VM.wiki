@@ -50,19 +50,6 @@ __Apple_Model_End__ = "iMac 2019"
 
 Running vmxtool to update file...
 ```
-If you want to also hide the fact that macOS is running in a VM change this line:
-
-```
-hypervisor.cpuid.v0 = "TRUE"
-```
-to
-```
-hypervisor.cpuid.v0 = "FALSE"
-```
-
-> [!CAUTION]
-> Note: that this is not always reliable and can cause macOS to kernel panic.
-
 The sysinfo tool can show you the details of the changes inside the macOS guest.
 
 Settings from a default VM before regen has been used:
