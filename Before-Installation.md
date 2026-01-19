@@ -1,19 +1,20 @@
 # Pre-installation Steps
 
-## Get the recoveryOS utility
+## Setup recoveryOS utility
 
-The recoveryOS utility must be downloaded from my project on [GitHub](https://github.com/DrDonk/recoveryOS/releases/tag/1.0.0). Please follow the [instructions](https://github.com/DrDonk/recoveryOS/blob/main/README.md) to set that up on your operating system.
+The recoveryOS utility is from my project on [GitHub](https://github.com/DrDonk/recoveryOS/releases/tag/1.0.0). 
+The programs are included in the OC4VM tools folder for your operating system. The tools do need qemu-img to work so please follow the [instructions](https://github.com/DrDonk/recoveryOS/blob/main/README.md) to set that up on your operating system.
 
 > [!NOTE]  
 > Do make sure the qemu-img utility is installed on your system so the correct disk format can be 
 > created from the raw download.
 
 ## Run recoveryOS and create a recovery VMDK
-Navigate to the extracted recoveryOS folder and then switch to one of these subfolders to find the correct build for your host operating system (I assume that this is for Intel/AMD machines.)
+Navigate to OC4VM tools folder and then switch to the folder for your host operating system.
 
-* Linux   - recoveryOS/linux/amd64
-* macOS   - recoveryOS/macos/amd64
-* Windows - recoveryOS/windows/amd64
+* Linux   - tools/linux/
+* macOS   - tools/macos/
+* Windows - tools/windows/
 
 Open a terminal or shell and then run the recoveryOS program in that folder.
 
