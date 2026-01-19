@@ -3,11 +3,27 @@
 ## Setup recoveryOS utility
 
 The recoveryOS utility is from my project on [GitHub](https://github.com/DrDonk/recoveryOS/releases/tag/1.0.0). 
-The programs are included in the OC4VM tools folder for your operating system. The tools do need qemu-img to work so please follow the [instructions](https://github.com/DrDonk/recoveryOS/blob/main/README.md) to set that up on your operating system.
+The programs are included in the OC4VM tools folder for your operating system. 
+
+### qemu-img
 
 > [!NOTE]  
 > Do make sure the qemu-img utility is installed on your system so the correct disk format can be 
 > created from the raw download.
+
+You will need to have qemu-img utility, from QEMU, on the path.
+
+* Linux - These can be installed from Linux repos, for example Debian based distros
+
+    `sudo apt install -y qemu-utils`
+
+* macOS - use [brew](https://brew.sh) package manager to install on macOS
+
+    `brew install qemu`
+
+* Windows - use [Chocolatey](https://chocolatey.org) or [Scoop](https://scoop.sh) to install on Windows
+
+    `choco/scoop install qemu`
 
 ## Run recoveryOS and create a recovery VMDK
 Navigate to OC4VM tools folder and then switch to the folder for your host operating system.
