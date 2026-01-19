@@ -1,11 +1,10 @@
 > [!NOTE]  
 > Changing the opencore.iso means that upgrading will need extra steps to re-implement your changes.
 
-The opencore.iso file is a hybrid between a CD and a disk image. It can be mounted as a writeable USB drive by changing a few settings in the guest VMX file and copying a VMDK description file to the guest folder.
+The opencore.iso file is a hybrid between a CD and a disk image. It can be mounted as a writeable USB drive by changing a few settings in the guest VMX file.
 
-1. The opencore.vmdk descriptor file can be found in the disks folder of the release. Copy it to the VM folder.
-2. Make sure that the VM is shutdown and closed in VMware. You may want to ensure you do not have snapshots if this is a permanent change to the VM.
-3. Open the VMX file, usually macos.vmx, in a text editor and find this section:
+1. Make sure that the VM is shutdown and closed in VMware. You may want to ensure you do not have snapshots if this is a permanent change to the VM.
+2. Open the VMX file, usually macos.vmx, in a text editor and find this section:
 ```
 __Hidden_USB_BOOT_Device__ = ""
 usb_xhci:0.deviceType = "cdrom-image"
