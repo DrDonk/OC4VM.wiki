@@ -98,6 +98,10 @@ You can delete the chunklist and dmg files if needed.
 Open the OC4VM folder and navigate to the `vmware` folder. Copy either the `AMD` or `Intel` folder to a new location. The new folder can be renamed if required.
 ![](assets/Screenshot-From-2026-01-17-12-51-50.png)
 
+## Generate iMac details with region
+
+
+
 ## Open VM
 Now we are going to setup the new VM to use the downloaded recovery image.
 ![](assets/Screenshot-From-2026-01-17-13-02-36.png)
