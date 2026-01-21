@@ -98,20 +98,6 @@ You can delete the chunklist and dmg files if needed.
 Open the OC4VM folder and navigate to the `vmware` folder. Copy either the `AMD` or `Intel` folder to a new location. The new folder can be renamed if required.
 ![](assets/Screenshot-From-2026-01-17-12-51-50.png)
 
-## Generate iMac details with regen
-
-From version 2.0.2 we hide the fact this is a VM and need to create some dummy data in our case an I<ac 2019.
-There is a command line tool available which will generate the lines for the VMX file in tools/host:
-
-regen.sh - Linux and macOS
-regen.cmd - Windows
-
-`Usage: regen.sh/regen.cmd path_to_vmx_file`
-
-The tool will show you the settings being set and write them to the specified VMX file.
-
-More details are documented here [Spoofing A Real Mac](Spoofing-A-Real-Mac).
-
 ## Open VM
 Now we are going to setup the new VM to use the downloaded recovery image.
 ![](assets/Screenshot-From-2026-01-17-13-02-36.png)
