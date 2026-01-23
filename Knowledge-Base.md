@@ -5,6 +5,6 @@ Apparently this is a known issue at Broadcom, https://techdocs.broadcom.com/us/e
 
 (From https://www.reddit.com/r/vmware/comments/1obdvqh/error_occur_after_vmware_25h2_update/)
 
-To fix it add this line to the VMX file"
+To fix it add this line to the VMX file:
 
 `mks.enableVulkanPresentation = "FALSE"`
