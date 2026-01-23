@@ -11,7 +11,7 @@
 ## OC4VM
 - ### [[Building OC4VM]]
 - ### [[OC4VM Tools]]
-- ### [[FAQ]]
+- ### [[Knowledge Base]]
 
 ## VMware
 - ### [[CPUs and Cores]]
