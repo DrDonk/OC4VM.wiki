@@ -1,4 +1,4 @@
-# Frequently Asked Questions
+# Knowledge Base
 ## VMware Workstation crash
 There is a VMware bug that is not directly related to OC4VM but has been seen when running a macOS VM.
 Apparently this is a known issue at Broadcom, https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/workstation-pro/25H2/release-notes/vmware-workstation-pro-25h2-release-notes.html.
