@@ -4,8 +4,6 @@
 
 Tested macOS versions
 
-:white_square_button: Catalina
-
 :white_check_mark: Big Sur
 
 :white_check_mark: Monterey
