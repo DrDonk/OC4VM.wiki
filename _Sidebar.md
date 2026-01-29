@@ -8,10 +8,11 @@
 - ### [[Installing macOS]]
 - ### [[After Installation]]
 
+- ## [[Knowledge Base]]
+
 ## OC4VM
 - ### [[Building OC4VM]]
 - ### [[OC4VM Tools]]
-- ### [[Knowledge Base]]
 
 ## VMware
 - ### [[CPUs and Cores]]
