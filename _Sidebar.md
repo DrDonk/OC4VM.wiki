@@ -8,7 +8,7 @@
 - ### [[Installing macOS]]
 - ### [[After Installation]]
 
-- ## [[Knowledge Base]]
+## [[Knowledge Base]]
 
 ## OC4VM
 - ### [[Building OC4VM]]
