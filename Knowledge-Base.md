@@ -8,7 +8,7 @@ During testing I have found that 25H2 on Linux is particularly unstable especial
 Broadcom's list of supported host OS is here https://knowledge.broadcom.com/external/article?legacyId=80807
 
 
-### VMware Workstation crash
+### VMware Workstation Crash
 There is a VMware bug that is not directly related to OC4VM but has been seen when running a macOS VM.
 
 If you look in the vmware.log file you will see a message:
