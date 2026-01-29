@@ -1,5 +1,14 @@
 # Knowledge Base
-## VMware Workstation crash
+
+## VMware
+
+### VMware Workstation Stability
+During testing I have found that 25H2 on Linux is particularly unstable especially with Wayland based desktop environments. VMware have acknowledged these issues. For the best environment I rolled back to Ubuntu 24.04 LTS and Workstation 17.6.4 and have not had any issues with it. 
+
+Broadcom's list of supported host OS is here https://knowledge.broadcom.com/external/article?legacyId=80807
+
+
+### VMware Workstation crash
 There is a VMware bug that is not directly related to OC4VM but has been seen when running a macOS VM.
 
 If you look in the vmware.log file you will see a message:
