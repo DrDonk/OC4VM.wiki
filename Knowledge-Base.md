@@ -15,6 +15,8 @@ https://community.broadcom.com/vmware-cloud-foundation/discussion/disabling-hype
 ### Stability
 During testing I have found that 25H2 on Linux is particularly unstable especially with Wayland based desktop environments. VMware have acknowledged these issues. For the best environment I rolled back to Ubuntu 24.04 LTS and Workstation 17.6.4 and have not had any issues with it. 
 
+This seems to have been resolved with 25H2u1 (25.0.1)
+
 Broadcom's list of supported host OS is here. https://knowledge.broadcom.com/external/article?legacyId=80807
 
 ### 25H2 Crash
