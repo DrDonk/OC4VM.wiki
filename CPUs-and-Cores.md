@@ -1,6 +1,6 @@
 macOS on VMware requires at least 2 CPUs otherwise it may kernel panic especially as the number of cores is scaled up. This is known behaviour and VMware Fusion explicitly displays a message warning about possible problems with a single CPU. So at a minimum use 2 CPUs in the VMware Processor settings dialog.
 
-The default VM templates do use 1 CPU / 2 cores which is a minimum and will work correctly but that is et as a lowest end spec for the VM and host. If you need to start scaling to more cores then increase the CPU count to be at least 2. 
+The default VM templates do use 1 CPU / 2 cores which is a minimum and will work correctly but that is a lowest end spec for the VM and host. If you need to start scaling to more cores then increase the CPU count to be at least 2. 
 
 For example:
 
