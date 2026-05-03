@@ -14,12 +14,30 @@ and the tools are found at:
 /Volumes/OPENCORE/OC4VM/tools/guest
 ```
 ***
-### shrinkdisk
-The shrinkdisk tool is used to recover unused disk space from the virtual drive. This
-can potentially reduce the amount of space used on the host system.
+### diskzero
+The diskzero tool is used to recover unused disk space from the virtual drive. This is the first 
+step and zeros out all free space on the main Data volume. (See diskshrink.)
 
 ```
-Usage: shrinkdisk
+Usage: diskzero.zsh
+```
+***
+### diskshrink
+The diskshrink tool is used to recover unused disk space from the virtual drive. This is the second
+step and instriucts VMware to recover the zero filled space. (See diskzero.)
+
+```
+Usage: diskshrink.zsh
+```
+***
+### cloak/uncloak
+The clock/unclock tool toggles macOS ability to see the VMM bit. When cloaked the VMM bit is off
+and macOS thinks it is running on a real Mac when used in conjuction with the spoof tool. Important
+system processes such as macOS installers and updaters still see the VMM bit which avoids bad
+updates. (See spoof.)
+
+```
+Usage: (un)cloak.zsh
 ```
 ***
 ### cpuid
@@ -39,7 +57,7 @@ It will show the settings and NVRAM variables that are set when imitation a real
 as serial number, ROM, MLB etc..
 
 ```
-Usage: sysinfo
+Usage: sysinfo.zsh
 ```
 
 ## OC4VM - Host Tools
@@ -78,3 +96,16 @@ Options:
 Example:
   macguest.sh -f ~/VMs/macos.vmx
 ```
+***
+## spoof
+This tool allows the guest to mimic an iMac 2019 (iMac19,2). There are 2 versions command line tool available 
+in tools/<host_os_name>:
+
+* spoof.sh - Linux and macOS
+* spoof.ps1 - Windows PowerShell
+
+```
+Usage: spoof.sh or spoof.ps1 path_to_vmx_file
+```
+The tool will show you the settings being set and write them to the specified VMX file.
+For more details see [spoofing](docs/spoof.md).
