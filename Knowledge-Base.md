@@ -33,3 +33,6 @@ Apparently this is a known issue at Broadcom, https://techdocs.broadcom.com/us/e
 To fix it add this line to the VMX file:
 
 `mks.enableVulkanPresentation = "FALSE"`
+
+> [!NOTE]  
+> This has been fixed in VMware Workstation Pro 25H2u1
