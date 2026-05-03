@@ -108,4 +108,4 @@ in tools/<host_os_name>:
 Usage: spoof.sh or spoof.ps1 path_to_vmx_file
 ```
 The tool will show you the settings being set and write them to the specified VMX file.
-For more details see [spoofing](docs/Spoofing-A-Real-Mac.md).
+For more details see [spoofing](docs/Spoofing-A-Real-Mac).
