@@ -23,6 +23,6 @@
 - ### [[Tahoe Sound Support with AppleHDA]]
 - ### [[Tahoe Sound Support with VoodooHDA]]
 - ### [[Spoofing A Real Mac]]
-- 
+
 ## Technical
 - ### [[Notes]]
