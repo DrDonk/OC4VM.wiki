@@ -30,14 +30,14 @@ step and instriucts VMware to recover the zero filled space. (See diskzero.)
 Usage: diskshrink.zsh
 ```
 ***
-### cloak/uncloak
-The clock/unclock tool toggles macOS ability to see the VMM bit. When cloaked the VMM bit is off
+### cloak
+The clock tool toggles macOS ability to see the VMM bit. When cloaked the VMM bit is off
 and macOS thinks it is running on a real Mac when used in conjuction with the spoof tool. Important
 system processes such as macOS installers and updaters still see the VMM bit which avoids bad
 updates. (See spoof.)
 
 ```
-Usage: (un)cloak.zsh
+Usage: cloak.zsh {on|off|status}
 ```
 ***
 ### cpuid
