@@ -15,7 +15,8 @@ https://community.broadcom.com/vmware-cloud-foundation/discussion/disabling-hype
 ### Stability
 During testing I have found that 25H2 on Linux is particularly unstable especially with Wayland based desktop environments. VMware have acknowledged these issues. For the best environment I rolled back to Ubuntu 24.04 LTS and Workstation 17.6.4 and have not had any issues with it. 
 
-This seems to have been resolved with 25H2u1 (25.0.1)
+> [!NOTE]  
+> This has been fixed in VMware Workstation Pro 25H2u1
 
 Broadcom's list of supported host OS is here. https://knowledge.broadcom.com/external/article?legacyId=80807
 
@@ -36,3 +37,6 @@ To fix it add this line to the VMX file:
 
 > [!NOTE]  
 > This has been fixed in VMware Workstation Pro 25H2u1
+
+### Shared Folders macOS Panic
+Occasionally using Shared Folders in macOS causes a kernel panic in the VMware HGFS driver. Currently the reasons for the panic are not known. If this affects you use macOS built-in file sharing using SMB.
