@@ -2,7 +2,7 @@
 
 These are my random notes whilst I was working on OC4VM. They may prove useful for other people.
 
-## 1.0 Opencore
+## 1.0 OpenCore
 
 ### 1.1 Core Count for AMD CPUs
 
@@ -33,7 +33,7 @@ the XNU kernel and is found in the open source code in the /xnu/osfmk/i386/cpuid
 | _mtrr_update_action                         | Set PAT MSR to 00070106h              | Not used                                    |
 
 #### 1.1.3 Set CPU as Haswell
-Older patches used a Penrhyn CPU and constant patching inside the OC boot disk. 
+Older patches used a Penryn CPU and constant patching inside the OC boot disk. 
 By setting the CPU type to be Haswell the cpuid.c code reads the MSR 0x35 for the
 core and thread count. VMware will pass through these core counts and OpenCore
 will ensure MSR 0x35 is correctly set in VMs.
