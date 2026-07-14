@@ -14,5 +14,5 @@ Tested macOS versions
 
 :white_check_mark: Sequoia
 
-:warning: Tahoe
+:white_check_mark: Tahoe
 
