@@ -1,4 +1,4 @@
-# Pre-installation Steps
+# Post-installation Steps
 
 ## Remove the RecoveryOS disk
 
