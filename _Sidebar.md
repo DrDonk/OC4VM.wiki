@@ -16,7 +16,7 @@
 
 ## VMware
 - ### [[CPUs and Cores]]
-- ### [[Make Boot Drive Writeable]]
+- ### [[Make-Boot-Drive-Read-Only-or-Read-Write]]
 
 ## macOS
 - ### [[Tahoe Limitations]]
