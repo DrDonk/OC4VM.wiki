@@ -16,7 +16,7 @@
 
 ## VMware
 - ### [[CPUs and Cores]]
-- ### [[Make-Boot-Drive-Read-Only-or-Read-Write]]
+- ### [[USB-Boot-Drive]]
 
 ## macOS
 - ### [[Tahoe Limitations]]
