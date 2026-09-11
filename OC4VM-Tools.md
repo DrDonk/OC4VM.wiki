@@ -4,7 +4,7 @@
 The OpenCore boot disk contains some useful tools to  provide information about the macOS guest.
 These tools are rarely needed but can be useful for diagnosing guest issues.
 
-The OC4VM boot drive should be mounted at in the macOS guest:
+The OC4VM boot drive should be mounted in the macOS guest at:
 ```
 /Volumes/OPENCORE
 ```
@@ -24,15 +24,15 @@ Usage: diskzero.zsh
 ***
 ### diskshrink
 The diskshrink tool is used to recover unused disk space from the virtual drive. This is the second
-step and instriucts VMware to recover the zero filled space. (See diskzero.)
+step and instructs VMware to recover the zero filled space. (See diskzero.)
 
 ```
 Usage: diskshrink.zsh
 ```
 ***
 ### cloak
-The clock tool toggles macOS ability to see the VMM bit. When cloaked the VMM bit is off
-and macOS thinks it is running on a real Mac when used in conjuction with the spoof tool. Important
+The cloak tool toggles macOS's ability to see the VMM bit. When cloaked, the VMM bit is off
+and macOS thinks it is running on a real Mac when used in conjunction with the spoof tool. Important
 system processes such as macOS installers and updaters still see the VMM bit which avoids bad
 updates. (See spoof.)
 
@@ -42,7 +42,7 @@ Usage: cloak.zsh {on|off|status}
 ***
 ### cpuid
 
-This program dumps the guests CPUID data which is used for debugging certain issues
+This program dumps the guest's CPUID data which is used for debugging certain issues
 within the guest. The cpuid utility has many parameters but the recommended options
 are these:
 
@@ -53,8 +53,8 @@ Usage: cpuid -d -c0
 ### sysinfo
 
 Use this tool if you have spoofed a real Mac and want to check the details in the guest.
-It will show the settings and NVRAM variables that are set when imitation a real Mac such
-as serial number, ROM, MLB etc..
+It will show the settings and NVRAM variables that are set when imitating a real Mac such
+as serial number, ROM, MLB, etc.
 
 ```
 Usage: sysinfo.zsh
@@ -69,17 +69,17 @@ machine to modify the VMware VMX file. The host tools are located in the folder:
 where there is a folder for each host operating system.
 ***
 ## macguest
-VMware Workstation does not allow the selection of the macOS Guest types in the user interface.
-This small program allows a VMX file to be opened and the version of macOS selected and written
+VMware Workstation does not allow the selection of the macOS guest types in the user interface.
+This small program allows a VMX file to be opened and the version of macOS to be selected and written
 back to the file.
 
-There are two separate versions one for Windows and another for Linux. This is not needed on
+There are two separate versions, one for Windows and another for Linux. This is not needed on
 VMware Fusion as the product allows selection of macOS guests directly.
 
-The Windows version is a small executable created in PowerShell. Run macguest.exe program and select
+The Windows version is a small executable created in PowerShell. Run the macguest.exe program and select
 the VMX file to modify.
 
-The Linux version provides a shell script to update the geustOS setting. It should be run from 
+The Linux version provides a shell script to update the guest OS setting. It should be run from 
 ```
 <installation_path>/tools/linux
 ```
@@ -98,7 +98,7 @@ Example:
 ```
 ***
 ## spoof
-This tool allows the guest to mimic an iMac 2019 (iMac19,2). There are 2 versions command line tool available 
+This tool allows the guest to mimic an iMac 2019 (iMac19,2). There are two versions command line tool available 
 in tools/<host_os_name>:
 
 * spoof.sh - Linux and macOS
