@@ -100,7 +100,7 @@ The general settings are:
 
 ```
 <usb>:#.present = "TRUE"
-<usb>:#.deviceType = "disk" or "cdrom-image
+<usb>:#.deviceType = "disk" or "cdrom-image"
 <usb>:#.fileName = "pathToFile.vmdk" or "pathToFile.iso"
 <usb>:#.readonly = "FALSE" or "TRUE"
 
