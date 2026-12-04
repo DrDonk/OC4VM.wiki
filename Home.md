@@ -4,15 +4,15 @@
 
 Tested macOS versions
 
-:white_check_mark: Big Sur
+🟢  Big Sur
 
-:white_check_mark: Monterey
+🟢 Monterey
 
-:white_check_mark: Ventura
+🟢 Ventura
 
-:white_check_mark: Sonoma
+🟢 Sonoma
 
-:white_check_mark: Sequoia
+🟢 Sequoia
 
 🟡 Tahoe
 
